@@ -1,6 +1,6 @@
 # Decisões e evidências da V0
 
-Registro da primeira construção. Descreve escolhas e lacunas; não cria regras além do [documento oficial](../DOBLA_FORGE_V0_DOCUMENTO_OFICIAL.md).
+Registro da primeira construção. Descreve escolhas e lacunas; não cria regras além do [documento oficial](../DÔBLA%20Forge%20V0/DOBLA_FORGE_V0_DOCUMENTO_OFICIAL.md).
 
 ## Evidência empírica usada
 

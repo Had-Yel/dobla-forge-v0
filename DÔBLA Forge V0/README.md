@@ -4,9 +4,7 @@ Framework adaptativo para orientar projetos com software, integrações, automa�
 
 ## Qual documento manda
 
-[DOBLA_FORGE_V0_DOCUMENTO_OFICIAL.md](DOBLA_FORGE_V0_DOCUMENTO_OFICIAL.md) é a fonte normativa desta versão do framework. Os guias abaixo explicam como ler e aplicar seus conceitos; não criam regras concorrentes. Se houver divergência, prevalece o documento oficial. Alterar uma regra do Forge exige atualizar esse documento e registrar a mudança no [log](registro/DOBLA_FORGE_V0_LOG.md).
-
-Os cinco arquivos anteriores à construção do framework foram preservados em [Início do Projeto](../Início%20do%20Projeto/). A cópia do documento oficial **nesta pasta** é a versão de trabalho do Forge V0; o arquivo em Início do Projeto permanece como referência de origem. Não edite as duas cópias independentemente.
+[DOBLA_FORGE_V0_DOCUMENTO_OFICIAL.md](DOBLA_FORGE_V0_DOCUMENTO_OFICIAL.md) é a fonte normativa desta versão do framework. Os guias abaixo explicam como ler e aplicar seus conceitos; não criam regras concorrentes. Se houver divergência, prevalece o documento oficial. O [modelo de log](templates/PROJETO_LOG.md) se destina a cada projeto que usar o DÔBLA. O [log de atividades da construção deste framework](../Início%20do%20Projeto/LOG_DE_ATIVIDADES.md) fica fora da V0.
 
 ## Mapa do framework
 
@@ -30,10 +28,8 @@ Os cinco arquivos anteriores à construção do framework foram preservados em [
 3. Defina Cells somente onde houver responsabilidade e fronteira reais; registre contratos nas interações entre elas. Se houver Agent, defina seus limites e qualquer Empower explícito.
 4. Escolha a menor solução correta para o caso. Verifique o resultado, atualize o arquivo master, registre mudanças relevantes no log e evidências no registro de testes. Mantenha secrets fora da documentação comum e do Git.
 
-Os [templates](templates/) são pontos de partida opcionais. O projeto pode usar seus documentos atuais se cumprirem a mesma função. As [referências complementares](registro/REFERENCIAS_COMPLEMENTARES.md) mostram como os materiais do Obsidian Vault foram adaptados.
-
-Os [aprendizados dos projetos de origem](registro/APRENDIZADOS_DOS_PROJETOS_DE_ORIGEM.md) explicam as lacunas preenchidas nesta V0. Essa leitura foi feita para construir o framework; um novo projeto consulta seu próprio contexto e não precisa percorrer o acervo histórico.
+Os [templates](templates/) são pontos de partida opcionais. O projeto pode usar seus documentos atuais se cumprirem a mesma função.
 
 ## Estado da V0
 
-O modelo de Cells, contratos, Empower conceitual, segurança, rastreabilidade, Source of Truth, Adaptation, Conformance e Learning local pertencem à base da V0. Router, Orchestrator, Task engine, Lease e alteração automática do Forge estão **adiados**. Uma eventual V1 será decidida depois com base nos registros de projetos que utilizarem a V0. Veja os [registros de construção](registro/) para histórico e decisões provisórias; eles não substituem a fonte normativa.
+O modelo de Cells, contratos, Empower conceitual, segurança, rastreabilidade, Source of Truth, Adaptation, Conformance e Learning local pertencem à base da V0. Router, Orchestrator, Task engine, Lease e alteração automática do Forge estão **adiados**. Uma eventual V1 será decidida depois com base nos registros de projetos que utilizarem a V0.

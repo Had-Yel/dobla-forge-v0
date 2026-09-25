@@ -684,7 +684,7 @@ Conformance pode detectar, apontar, recomendar e explicar. Não deve automaticam
 
 # 23. DÔBLA Learning
 
-Learning é o ciclo pelo qual **cada projeto que usa o DÔBLA** melhora suas próprias regras e práticas a partir de histórico verificável. A experiência de outros projetos pode inspirar a construção do Forge, mas não é consulta obrigatória para uma tarefa nem condição para o aprendizado de um projeto.
+Learning é o ciclo pelo qual **cada projeto que usa o DÔBLA** melhora suas próprias regras e práticas a partir de histórico verificável. Consultar outros projetos não é condição para aprender nem requisito para iniciar uma tarefa.
 
 ```text
 problema ou oportunidade no projeto
@@ -1046,17 +1046,11 @@ Antes de uma decisão estrutural:
 
 ---
 
-# 37. Relação com projetos existentes
+# 37. Aplicação a projetos existentes
 
-Os projetos atuais do operador são **fontes empíricas de referência** para o Forge.
+Um projeto existente pode adotar o DÔBLA de forma gradual e proporcional ao seu contexto. Não precisa ser refeito para se encaixar em uma árvore de arquivos ou em uma tecnologia específica. A adaptação deve preservar o trabalho vigente e registrar as decisões que realmente mudarem.
 
-Eles servem para encontrar padrões reais, validar utilidade, identificar necessidades recorrentes, perceber exceções e testar Adaptabilidade.
-
-Eles não devem ser tratados como implementações oficiais do DÔBLA e não devem ser modificados automaticamente apenas para se alinhar ao Forge.
-
-Essa leitura histórica serve para completar as lacunas da V0. Ao aplicar o DÔBLA em um projeto, trabalhe com o contexto, as fontes e o Learning **daquele projeto**; não é necessário revisar o acervo de outros projetos. Exemplos pequenos e restritos a uma plataforma não precisam sustentar regras gerais de arquitetura.
-
-> **O Forge aprende com os projetos; os projetos não existem para servir ao Forge.**
+Ao aplicar o DÔBLA, consulte o estado, as fontes e o Learning **daquele projeto**. A tarefa não exige revisar outros projetos. Práticas locais validadas podem prevalecer nesse contexto por Adaptation registrada, sem alterar o framework ou impor refatoração a terceiros.
 
 ---
 
