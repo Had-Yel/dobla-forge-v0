@@ -16,4 +16,4 @@ Essas descrições são orientação conceitual, não contratos ou hierarquia of
 
 ## Critério para introduzir depois
 
-Registre o problema observado, a solução simples já tentada, o custo de não agir, fronteiras e contratos afetados, autoridade necessária, observabilidade, risco e possibilidade de remover ou substituir a solução. Preserve Cells e contratos existentes quando viável. Só promova um padrão ao Forge após evidência recorrente e revisão da fonte normativa.
+Registre o problema observado, a solução simples já tentada, o custo de não agir, fronteiras e contratos afetados, autoridade necessária, observabilidade, risco e possibilidade de remover ou substituir a solução. Preserve Cells e contratos existentes quando viável. Um projeto pode adotar um Router próprio quando essa análise justificar; isso não introduz um Router obrigatório no Forge. Uma mudança na fonte normativa pertence a uma revisão deliberada do framework.

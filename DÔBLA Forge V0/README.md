@@ -20,7 +20,8 @@ Os cinco arquivos anteriores à construção do framework foram preservados em [
 | [Security](operacao/SECURITY.md), [rastreabilidade](operacao/RASTREABILIDADE.md) e [observabilidade](operacao/OBSERVABILIDADE.md) | Como limitar risco, recuperar estado e entender o que aconteceu? |
 | [Ciclo de tarefa e contexto](praticas/CICLO_DE_TAREFA_E_CONTEXTO.md), [engenharia de Agents](praticas/ENGENHARIA_DE_AGENTS.md) e [backend e integrações](praticas/BACKEND_E_INTEGRACOES.md) | Como aplicar o Forge com continuidade, economia de contexto e validação? |
 | [Aplicação SDR](aplicacoes/AGENTE_SDR.md) | Como os conceitos se traduzem em um caso concreto sem virar regra geral? |
-| [Router e orquestração](evolucao/ROUTER_E_ORQUESTRACAO.md) e [Learning](evolucao/LEARNING.md) | Quais conceitos estão preservados para evolução, sem implementação obrigatória na V0? |
+| [Learning](evolucao/LEARNING.md) | Como cada projeto aprende e adota regras próprias sem alterar o Forge? |
+| [Router e orquestração](evolucao/ROUTER_E_ORQUESTRACAO.md) | Quais mecanismos permanecem opcionais e adiados na V0? |
 
 ## Aplicar em um projeto
 
@@ -31,6 +32,8 @@ Os cinco arquivos anteriores à construção do framework foram preservados em [
 
 Os [templates](templates/) são pontos de partida opcionais. O projeto pode usar seus documentos atuais se cumprirem a mesma função. As [referências complementares](registro/REFERENCIAS_COMPLEMENTARES.md) mostram como os materiais do Obsidian Vault foram adaptados.
 
+Os [aprendizados dos projetos de origem](registro/APRENDIZADOS_DOS_PROJETOS_DE_ORIGEM.md) explicam as lacunas preenchidas nesta V0. Essa leitura foi feita para construir o framework; um novo projeto consulta seu próprio contexto e não precisa percorrer o acervo histórico.
+
 ## Estado da V0
 
-O modelo de Cells, contratos, Empower conceitual, segurança, rastreabilidade, Source of Truth, Adaptation e Conformance pertencem à base da V0. Router, Orchestrator, Task engine, Lease e Learning autoaplicável estão **adiados** até haver necessidade real. Veja os [registros de construção](registro/) para histórico e decisões provisórias; eles não substituem a fonte normativa.
+O modelo de Cells, contratos, Empower conceitual, segurança, rastreabilidade, Source of Truth, Adaptation, Conformance e Learning local pertencem à base da V0. Router, Orchestrator, Task engine, Lease e alteração automática do Forge estão **adiados**. Uma eventual V1 será decidida depois com base nos registros de projetos que utilizarem a V0. Veja os [registros de construção](registro/) para histórico e decisões provisórias; eles não substituem a fonte normativa.

@@ -666,6 +666,8 @@ Pode ser aplicada por organização, cliente, projeto, branch, ambiente ou outro
 
 Quando relevante, registra regra adaptada, justificativa, escopo, autor, data e impacto.
 
+Se o Learning do projeto demonstrar uma regra melhor que um default do Forge para aquele contexto, a regra local registrada prevalece naquele escopo. A decisão deve explicar como preserva ou trata as invariantes e não muda o documento oficial.
+
 > **A adaptação contextualiza o padrão; não destrói o princípio-base.**
 
 ---
@@ -682,25 +684,22 @@ Conformance pode detectar, apontar, recomendar e explicar. Não deve automaticam
 
 # 23. DÔBLA Learning
 
-Learning representa a capacidade futura de aprender com histórico verificável.
+Learning é o ciclo pelo qual **cada projeto que usa o DÔBLA** melhora suas próprias regras e práticas a partir de histórico verificável. A experiência de outros projetos pode inspirar a construção do Forge, mas não é consulta obrigatória para uma tarefa nem condição para o aprendizado de um projeto.
 
 ```text
-falha ou aprendizado
+problema ou oportunidade no projeto
 → registro
-→ classificação
+→ análise de causa e alcance
 → proposta
-→ revisão humana
-→ teste
-→ promoção
+→ validação proporcional ao risco
+→ adoção no projeto
 ```
 
-Princípios:
+Uma prática pode se tornar princípio **dentro do próprio projeto** após uma ocorrência, sem esperar repetição em outros projetos, quando problema, causa, condições de aplicação, limites e validação estiverem claros. Se uma regra melhor substituir uma orientação default do Forge naquele projeto, registre a adaptação, seu alcance e a razão da escolha. Registre também o que foi observado, o que ainda é hipótese e as consequências da decisão. Atualize o arquivo master com a regra vigente, preserve o histórico no log e vincule a evidência de teste. Revisão humana e autorização seguem risco, Empower e regras do projeto; Learning não concede poderes novos.
 
-- não modificar o Forge silenciosamente;
-- distinguir aprendizado específico de projeto de padrão geral;
-- promover ao Forge apenas padrões recorrentes e comprovados;
-- manter mudanças versionadas e reversíveis;
-- aprender a partir de evidência, não de memória vaga.
+**Evoluir o próprio Forge é outro ato.** Uma regra local não altera a fonte normativa. Os registros de projetos que utilizarem o Forge poderão embasar uma versão futura, mediante decisão deliberada do operador, conforme a seção 38. Projetos anteriores não precisam ser revisitados para que um projeto aprenda ou adote uma regra própria.
+
+Automação que altera o Forge por conta própria permanece fora da V0.
 
 > **Contexto → ação → evidência → aprendizado → próximo contexto melhor.**
 
@@ -785,6 +784,8 @@ Pode utilizar logs, IDs de correlação, métricas, eventos, tracing e auditoria
 
 A implementação pode evoluir. A capacidade de observar não deve ser ignorada.
 
+Para declarar um resultado, distinga desenho, teste local, versão registrada, publicação, versão ativa, aceitação por um provedor e efeito observado no destinatário ou no estado de autoridade. Uma etapa não prova automaticamente a seguinte. Registre a evidência alcançada e a pendência de verificação conforme o risco do fluxo.
+
 ---
 
 # 27. Eficiência e economia de contexto
@@ -811,6 +812,8 @@ Ao iniciar uma tarefa em um projeto que usa GitHub, conferir a revisão remota e
 Ler o arquivo master do projeto e apenas as fontes adicionais necessárias para a tarefa. Consultar no log, no registro de testes e nas evidências existentes o que já foi verificado, em qual revisão e ambiente, antes de repetir investigação ou execução. Resultado anterior pode ser reutilizado quando ainda se aplica; mudanças de código, dados, dependências, ambiente ou critérios podem exigir nova validação.
 
 Após uma mudança relevante, atualizar o estado corrente no arquivo master, registrar no log a ação e a evidência, e acrescentar ou atualizar o registro de testes quando houver validação. O cache é uma estratégia possível para evitar recomputação, com escopo, origem, validade e invalidação identificáveis. A V0 não exige um arquivo de cache nem um mecanismo universal.
+
+Quando código versionado, versão ativa, dados operacionais e documentação divergirem, identifique qual fonte responde à pergunta da tarefa e investigue o desvio antes de concluir ou agir. Um resultado em cache perde validade também quando a fonte externa ou a regra que o produziu muda, mesmo que o prazo ainda não tenha vencido.
 
 ---
 
@@ -1014,14 +1017,14 @@ Antes de uma decisão estrutural:
 - rastreabilidade;
 - organização documental;
 - Adaptation;
-- Conformance.
+- Conformance;
+- Learning local por projeto.
 
 ## 36.2 Definidos conceitualmente, implementação progressiva
 
 - Commands;
 - Security Commands;
 - Snapshot/Backup/Rollback;
-- Learning;
 - Context Builder;
 - Cache;
 - telemetria de custos;
@@ -1051,6 +1054,8 @@ Eles servem para encontrar padrões reais, validar utilidade, identificar necess
 
 Eles não devem ser tratados como implementações oficiais do DÔBLA e não devem ser modificados automaticamente apenas para se alinhar ao Forge.
 
+Essa leitura histórica serve para completar as lacunas da V0. Ao aplicar o DÔBLA em um projeto, trabalhe com o contexto, as fontes e o Learning **daquele projeto**; não é necessário revisar o acervo de outros projetos. Exemplos pequenos e restritos a uma plataforma não precisam sustentar regras gerais de arquitetura.
+
 > **O Forge aprende com os projetos; os projetos não existem para servir ao Forge.**
 
 ---
@@ -1068,7 +1073,7 @@ uso real
 → incorporação
 ```
 
-Uma regra só deve subir de um projeto específico para o Forge quando houver justificativa suficiente.
+Uma regra aprendida dentro de um projeto permanece naquele projeto. Os registros gerados ao aplicar a V0 poderão fundamentar uma eventual V1. A evolução do Forge requer decisão explícita do operador, avaliação do alcance e dos limites, revisão da fonte normativa e registro versionado. Não ocorre como consequência automática do Learning local.
 
 Decisões provisórias devem continuar identificáveis como provisórias.
 

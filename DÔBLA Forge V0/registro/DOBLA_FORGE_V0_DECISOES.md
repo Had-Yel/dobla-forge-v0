@@ -77,3 +77,12 @@ Arquivos principais consultados, com caminhos relativos à raiz do Obsidian Vaul
 - **Impacto:** a próxima tarefa pode reutilizar contexto e evidência sem presumir que um cache técnico já exista. O arquivo master continua a fonte de contexto corrente e o log continua histórico.
 - **Reversibilidade:** alta nos guias e templates; alteração da regra oficial requer nova versão registrada.
 - **Status:** **ADOTADA NA V0**.
+
+## D-05 — Lacunas históricas e Learning por projeto
+
+- **Problema:** os registros de ISESMT e DCC mostram diferenças entre artefato, publicação e efeito, além de regras locais aprendidas durante a execução. A V0 descrevia Learning como promoção de padrões recorrentes ao Forge, confundindo aprendizado do projeto com evolução do framework.
+- **Decisão:** completar a V0 com Learning local, escala de evidência, comparação entre código versionado e versão ativa, reconciliação de identidade, evento causal versus estado consolidado e validade de cache. A regra melhor demonstrada por um projeto pode prevalecer nele mediante Adaptation registrada; não altera o Forge. Uma V1 poderá ser decidida depois com base em registros de projetos que usarem a V0.
+- **Justificativa e evidência:** leitura histórica dos projetos de Database/CRM, WebChats, Backup e Dashboard do cliente ISESMT e de Anotaqui e IA SDR do cliente DCC, resumida em [aprendizados dos projetos de origem](APRENDIZADOS_DOS_PROJETOS_DE_ORIGEM.md). Canastra não foi usado como fundamento de regra geral.
+- **Impacto:** a aplicação do Forge consulta o contexto do próprio projeto, sem exigir análise dos projetos de origem. Os guias detalham escolhas proporcionais sem impor n8n, Supabase, Router ou mecanismos universais.
+- **Reversibilidade:** as regras desta V0 ficam versionadas; adaptações locais são rastreáveis no projeto.
+- **Status:** **ADOTADA NA V0**, mediante orientação do operador. Nenhum projeto de origem foi modificado.

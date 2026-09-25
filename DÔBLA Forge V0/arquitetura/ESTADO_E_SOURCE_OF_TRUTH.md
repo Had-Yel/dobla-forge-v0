@@ -19,3 +19,5 @@ Para cada linha, deixe claro como conflitos e atrasos de sincronização são tr
 ## Estado operacional e técnico
 
 O Git, quando adotado, registra estado **técnico versionado**: código, contratos e documentação. Isso não faz do repositório autoridade automática sobre reuniões, leads, pagamentos ou outros dados operacionais externos. [Log e checkpoint](../operacao/RASTREABILIDADE.md) também têm funções diferentes da Source of Truth do dado.
+
+Para uma tarefa concreta, pergunte qual fonte responde a cada questão: revisão do código, versão ativa no ambiente, dado operacional atual, decisão vigente no arquivo master ou sequência histórica no log. Se as fontes discordarem, registre a divergência e verifique sua causa antes de usar uma cópia como prova do estado atual.

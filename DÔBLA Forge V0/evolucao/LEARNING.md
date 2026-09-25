@@ -1,13 +1,17 @@
 # Learning e evolução do Forge
 
-**Fonte normativa:** [documento oficial](../DOBLA_FORGE_V0_DOCUMENTO_OFICIAL.md), seções 23, 36 e 38.
+**Fonte normativa:** [documento oficial](../DOBLA_FORGE_V0_DOCUMENTO_OFICIAL.md), seções 22, 23 e 38.
 
 ## O que é
 
-Learning é a possibilidade futura de melhorar o Forge a partir de histórico verificável. Seu fluxo conceitual é: ocorrência ou aprendizado, registro, classificação, proposta, revisão humana, teste e promoção. A V0 não inclui um sistema que se modifica sozinho.
+Learning é a melhoria de **cada projeto que usa o DÔBLA** a partir de ocorrências e resultados verificáveis. Seu fluxo é: registrar o problema, analisar a causa e o alcance, propor uma regra, validar conforme o risco e adotar a regra no projeto. Isso não cria um sistema que modifica o Forge.
 
-## Projeto específico ou padrão do Forge?
+## Princípio local do projeto
 
-Uma solução útil num projeto continua sendo decisão daquele projeto até haver evidência de que se repete e melhora outros contextos. A promoção exige explicar problema, evidência, impacto sobre as invariantes, custo de mudança e como validar a nova regra. Se aprovada, a regra entra no [documento oficial](../DOBLA_FORGE_V0_DOCUMENTO_OFICIAL.md) e fica versionada; o log registra o ocorrido.
+Uma prática pode virar princípio local a partir de uma única ocorrência bem compreendida. Documente: problema, causa, evidência, condições em que a regra funciona, limites, validação e efeito esperado. Diferencie fato observado de hipótese. Marque qual orientação ou decisão anterior foi substituída, para que a próxima tarefa não recupere uma regra vencida.
 
-Adaptações e resultados de Conformance podem fornecer evidência, mas não alteram silenciosamente a doutrina. Projetos legados continuam válidos e não são automaticamente refatorados após uma evolução do Forge.
+Se a regra local for melhor para aquele projeto do que um default do Forge, registre a [Adaptation](../governanca/ADAPTATION_E_CONFORMANCE.md) e mantenha a regra vigente no arquivo master, com histórico e testes referenciados. Não é preciso consultar ou alterar outros projetos. Revisão e autorização seguem o risco e o Empower aplicável.
+
+## Evolução do Forge
+
+Learning local não altera o documento oficial. Os registros obtidos ao usar a V0 podem, se o operador decidir, fundamentar uma futura V1. Essa é uma revisão deliberada do framework, separada da adoção de regras locais. Projetos legados não são refatorados automaticamente.

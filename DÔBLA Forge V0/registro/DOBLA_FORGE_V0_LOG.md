@@ -34,6 +34,14 @@ Histórico da evolução do Forge. O estado e as regras vigentes estão no [docu
 - O operador confirmou como prática geral o ciclo de conferir GitHub, ler e atualizar o arquivo master e consultar logs, testes e cache. A seção 27.1 do documento oficial incorpora essa regra nos projetos com fluxo de GitHub, sem presumir cache já implementado.
 - Criados guias de ciclo de tarefa, engenharia de Agents, backend e integrações, aplicação SDR e templates opcionais de tarefa e registro de testes. Arquivos de referência e projetos existentes permaneceram intocados.
 
+## 2026-09-25 — Lacunas históricas e Learning local
+
+- Feita leitura de inventário, documentos, logs, relatórios, fluxos, código e planilhas legíveis dos clientes ISESMT e DCC, sem alterar esses projetos. Pastas de segredos, mídia e executáveis não foram usados para extrair princípios.
+- O [registro de aprendizados](APRENDIZADOS_DOS_PROJETOS_DE_ORIGEM.md) distingue os projetos de cada cliente e documenta os limites da evidência. Canastra foi excluído como base de regras gerais por ser um chatbot simples de plataforma única.
+- O [documento oficial](../DOBLA_FORGE_V0_DOCUMENTO_OFICIAL.md) passou a tratar Learning como aprendizado de cada projeto. Uma regra local validada pode prevalecer naquele projeto por Adaptation; o Forge não muda automaticamente. Uma eventual V1 dependerá de decisão futura do operador baseada no uso da V0.
+- Complementadas as orientações sobre níveis de evidência, diferença entre código e versão ativa, identidade entre sistemas, evento causal versus estado consolidado e invalidação de cache. A coexistência de n8n e Supabase no ISESMT foi tratada como exemplo de implementação, não como prescrição tecnológica.
+- Registro de decisão: [D-05](DOBLA_FORGE_V0_DECISOES.md). Verificações de links, alterações e conteúdo sensível devem acompanhar o checkpoint desta revisão.
+
 ## Para próximas entradas
 
 Registre data, escopo, ação, resultado, verificação e referência ao artefato ou checkpoint quando houver. Uma mudança de regra deve apontar também para a alteração no documento oficial.

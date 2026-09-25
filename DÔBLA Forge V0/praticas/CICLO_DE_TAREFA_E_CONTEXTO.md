@@ -6,6 +6,8 @@
 
 Em projeto com GitHub, consulte a revisão remota, o ramo e as mudanças locais antes de começar. Compare com o que o arquivo master descreve. Se houver divergência, determine qual estado será trabalhado e registre a decisão; não substitua alterações locais silenciosamente. Em outro fluxo, consulte sua fonte técnica equivalente.
 
+Confira separadamente a versão **ativa** no ambiente relevante. Código versionado, versão publicada e execução real podem divergir durante uma mudança; o Git não comprova sozinho o que está operando.
+
 ## 2. Montar o contexto mínimo
 
 Leia o arquivo master para objetivo, arquitetura, estado corrente, decisões vigentes, riscos e próximos passos. Abra código, contratos, documentação, dados operacionais e histórico apenas no recorte exigido pela tarefa. Identifique a autoridade de cada informação: a revisão técnica, o dado operacional e a memória documental podem estar em lugares distintos.
@@ -23,6 +25,7 @@ Atualize o arquivo master com o estado **vigente**, sem copiar todo o histórico
 ## Cache sem obrigação de infraestrutura
 
 Cache é uma opção quando repetir consulta ou cálculo tem custo relevante. Um cache útil identifica chave/escopo, fonte, revisão ou momento de origem, prazo/condição de validade e gatilho de invalidação. Pode começar como referência documental a uma evidência reutilizável; só implemente arquivo ou serviço próprio se houver benefício real. Cache vencido não prova estado atual.
+Quando a informação vem de uma fonte mutável, considere mudanças nessa fonte ou na regra de derivação como gatilhos de invalidação, mesmo antes de vencer um prazo. Se a decisão depende do valor atual, releia a fonte de autoridade.
 
 ## Decisões econômicas
 
