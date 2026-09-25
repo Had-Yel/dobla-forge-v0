@@ -21,6 +21,13 @@ Histórico da evolução do Forge. O estado e as regras vigentes estão no [docu
 - A pedido do operador, os documentos e templates produzidos na primeira execução foram reunidos em `forge-v0/`. Os cinco artefatos preexistentes permaneceram na raiz.
 - O `.gitignore` permanece na raiz por ser configuração de proteção do repositório inteiro. Links internos foram ajustados para a nova localização.
 
+## 2026-09-25 — Estrutura do framework solicitada pelo operador
+
+- Os cinco arquivos de origem foram movidos, sem edição de conteúdo, para `Início do Projeto/` na raiz do repositório.
+- A pasta operacional anterior foi reorganizada como `DÔBLA Forge V0/`. O documento oficial foi copiado integralmente para ela como fonte normativa de trabalho; o original preservado documenta a origem.
+- Criados guias para fundamentos, arquitetura, governança, operação e evolução. A organização documental descrita no guia de projetos se aplica a projetos que usam o DÔBLA, não à estrutura interna do Forge.
+- Router e orquestração foram descritos como conceitos adiados, conforme a fonte oficial. O operador pediu revisão local antes de qualquer nova atualização no Git ou publicação no GitHub; esta reorganização permanece sem novo commit.
+
 ## Para próximas entradas
 
 Registre data, escopo, ação, resultado, verificação e referência ao artefato ou checkpoint quando houver. Uma mudança de regra deve apontar também para a alteração no documento oficial.

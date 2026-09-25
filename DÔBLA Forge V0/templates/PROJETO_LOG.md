@@ -1,6 +1,6 @@
 # [Nome do projeto] — log
 
-> Template opcional. Histórico do que aconteceu; o estado corrente fica no documento principal do projeto. Referência normativa: [DÔBLA Forge V0](../../DOBLA_FORGE_V0_DOCUMENTO_OFICIAL.md).
+> Template opcional. Histórico do que aconteceu; o estado corrente fica no documento principal do projeto. Referência normativa: [DÔBLA Forge V0](../DOBLA_FORGE_V0_DOCUMENTO_OFICIAL.md).
 
 ## [AAAA-MM-DD HH:MM fuso] — [evento]
 

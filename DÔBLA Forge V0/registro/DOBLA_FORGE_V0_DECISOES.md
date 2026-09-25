@@ -25,24 +25,24 @@ Arquivos principais consultados, com caminhos relativos à raiz do Obsidian Vaul
 
 ## Decisões provisórias
 
-### D-01 — Manter a raiz física atual
+### D-01 — Manter a raiz física atual (superada)
 
 - **Problema:** o prompt histórico chama a pasta de `Outros Projetos/DÔBLA`, mas os artefatos oficiais estão em `Outros Projetos/Pessoal/DÔBLA forge - Framework`.
 - **Decisão:** manter a raiz com os cinco artefatos preexistentes e reunir os arquivos operacionais criados na subpasta `forge-v0/`, dentro da mesma pasta de projeto.
 - **Justificativa e evidência:** evita cópia concorrente da fonte normativa e movimentação dos arquivos do usuário.
 - **Impacto:** as duas origens ficam distinguíveis; links locais atravessam a fronteira entre raiz e subpasta. A nomenclatura física ainda difere do exemplo da doutrina.
 - **Reversibilidade:** alta; uma mudança de pasta pode ser feita depois com revisão de links.
-- **Status:** **PROVISÓRIO**.
-- **Revisão humana:** confirmar se esta é a localização definitiva do Forge.
+- **Status:** **SUPERADA** pela orientação posterior do operador de separar arquivos de origem e framework em duas pastas.
+- **Revisão humana:** não pendente para a V0 atual.
 
-### D-02 — Três templates, sem árvore obrigatória
+### D-02 — Três templates, sem árvore obrigatória (revista)
 
 - **Problema:** a V0 precisa ser utilizável sem transformar conceitos futuros em formulários vazios.
 - **Decisão:** oferecer documento principal de projeto, log e registro de Cell/contrato. O último inclui seção condicional para Agent e Empower; Adaptation cabe no documento principal quando houver.
 - **Justificativa e evidência:** principal + log repetem-se em DCC e ISESMT; contratos aparecem nas integrações; Agents já são usados. Não se observou demanda recorrente para template próprio de checkpoint, auditoria, Learning ou Router.
 - **Impacto:** menos arquivos iniciais; o projeto escolhe o que aplicar.
 - **Reversibilidade:** alta; templates podem ser editados ou acrescentados por uso comprovado.
-- **Status:** **PROVISÓRIO**.
+- **Status:** **REVISTA**; a construção posterior acrescentou um template opcional de Empower, solicitado pelo detalhamento do ramo de governança.
 - **Revisão humana:** experimentar os templates num projeto real e identificar campos desnecessários ou ausentes.
 
 ### D-03 — Git local do Forge
@@ -60,3 +60,11 @@ Arquivos principais consultados, com caminhos relativos à raiz do Obsidian Vaul
 - Nenhum projeto piloto foi adaptado ao Forge nesta execução; a utilidade dos templates ainda precisa ser observada no uso.
 - Não há contrato técnico universal nem formato obrigatório de Empower, Adaptation ou Conformance. O documento oficial os define conceitualmente e cada projeto concretiza quando necessário.
 - Não foi estabelecida política de backup ou publicação remota para esta pasta.
+
+## Direção posterior do operador
+
+- Os cinco arquivos que deram origem ao trabalho ficam em `Início do Projeto/`, preservados sem edição.
+- `DÔBLA Forge V0/` contém a fonte normativa de trabalho, guias por ramo e templates para aplicar o framework a projetos reais.
+- O guia de organização descreve projetos **que usam** o DÔBLA; não impõe a árvore interna do Forge aos projetos.
+- Router e estruturas correlatas permanecem conceituais e adiados na V0, conforme o documento oficial.
+- Alterações desta reorganização devem ser revistas localmente antes de qualquer novo commit ou publicação externa.
