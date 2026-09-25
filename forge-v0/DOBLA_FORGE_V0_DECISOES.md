@@ -1,6 +1,6 @@
 # Decisões e evidências da V0
 
-Registro da primeira construção. Descreve escolhas e lacunas; não cria regras além do [documento oficial](DOBLA_FORGE_V0_DOCUMENTO_OFICIAL.md).
+Registro da primeira construção. Descreve escolhas e lacunas; não cria regras além do [documento oficial](../DOBLA_FORGE_V0_DOCUMENTO_OFICIAL.md).
 
 ## Evidência empírica usada
 
@@ -28,9 +28,9 @@ Arquivos principais consultados, com caminhos relativos à raiz do Obsidian Vaul
 ### D-01 — Manter a raiz física atual
 
 - **Problema:** o prompt histórico chama a pasta de `Outros Projetos/DÔBLA`, mas os artefatos oficiais estão em `Outros Projetos/Pessoal/DÔBLA forge - Framework`.
-- **Decisão:** construir a V0 na pasta onde os cinco artefatos já estavam.
+- **Decisão:** manter a raiz com os cinco artefatos preexistentes e reunir os arquivos operacionais criados na subpasta `forge-v0/`, dentro da mesma pasta de projeto.
 - **Justificativa e evidência:** evita cópia concorrente da fonte normativa e movimentação dos arquivos do usuário.
-- **Impacto:** links locais permanecem juntos; a nomenclatura física difere do exemplo da doutrina.
+- **Impacto:** as duas origens ficam distinguíveis; links locais atravessam a fronteira entre raiz e subpasta. A nomenclatura física ainda difere do exemplo da doutrina.
 - **Reversibilidade:** alta; uma mudança de pasta pode ser feita depois com revisão de links.
 - **Status:** **PROVISÓRIO**.
 - **Revisão humana:** confirmar se esta é a localização definitiva do Forge.

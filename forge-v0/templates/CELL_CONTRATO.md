@@ -1,6 +1,6 @@
 # [Nome da Cell] — responsabilidade e contrato
 
-> Template opcional para uma capacidade que realmente tenha responsabilidade e fronteira próprias. Uma tabela, SDK, Edge Function ou banco não vira Cell por existir. Referência normativa: [DÔBLA Forge V0](../DOBLA_FORGE_V0_DOCUMENTO_OFICIAL.md).
+> Template opcional para uma capacidade que realmente tenha responsabilidade e fronteira próprias. Uma tabela, SDK, Edge Function ou banco não vira Cell por existir. Referência normativa: [DÔBLA Forge V0](../../DOBLA_FORGE_V0_DOCUMENTO_OFICIAL.md).
 
 ## Identidade e fronteira
 

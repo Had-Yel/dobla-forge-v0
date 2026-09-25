@@ -1,6 +1,6 @@
 # Log do DÔBLA Forge V0
 
-Histórico da evolução do Forge. O estado e as regras vigentes estão no [documento oficial](DOBLA_FORGE_V0_DOCUMENTO_OFICIAL.md); este log não os substitui.
+Histórico da evolução do Forge. O estado e as regras vigentes estão no [documento oficial](../DOBLA_FORGE_V0_DOCUMENTO_OFICIAL.md); este log não os substitui.
 
 ## 2026-09-25 — Fundação inicial
 
@@ -15,6 +15,11 @@ Histórico da evolução do Forge. O estado e as regras vigentes estão no [docu
 
 - O operador forneceu a identidade Git para este repositório; ela foi configurada localmente, sem alterar a configuração global.
 - Os arquivos da V0 foram preparados para o commit inicial. Não foi criado remote nem feita publicação externa.
+
+## 2026-09-25 — Organização da pasta
+
+- A pedido do operador, os documentos e templates produzidos na primeira execução foram reunidos em `forge-v0/`. Os cinco artefatos preexistentes permaneceram na raiz.
+- O `.gitignore` permanece na raiz por ser configuração de proteção do repositório inteiro. Links internos foram ajustados para a nova localização.
 
 ## Para próximas entradas
 

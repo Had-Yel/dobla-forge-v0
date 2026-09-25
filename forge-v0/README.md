@@ -4,7 +4,7 @@ Framework adaptativo para construir, evoluir, operar e auditar projetos com soft
 
 ## Comece aqui
 
-1. Leia [o documento oficial](DOBLA_FORGE_V0_DOCUMENTO_OFICIAL.md). Ele é a **única fonte normativa principal** desta V0. Em divergências, prevalece sobre qualquer outro arquivo desta pasta.
+1. Leia [o documento oficial](../DOBLA_FORGE_V0_DOCUMENTO_OFICIAL.md). Ele é a **única fonte normativa principal** desta V0. Em divergências, prevalece sobre qualquer arquivo auxiliar.
 2. Para iniciar ou compreender um projeto, identifique sua fonte de contexto corrente, seu log, as fontes de verdade por domínio de dado e as fronteiras das capacidades envolvidas. Um projeto legado pode manter sua própria estrutura.
 3. Use os [templates](templates/) somente onde ajudarem. Adapte ou dispense se a documentação existente já cumprir a função. Eles são auxiliares, não regras adicionais.
 4. Registre mudanças relevantes no [log do Forge](DOBLA_FORGE_V0_LOG.md). Registre escolhas ainda abertas em [decisões da V0](DOBLA_FORGE_V0_DECISOES.md). A alteração de uma regra exige edição do documento oficial.
@@ -13,13 +13,13 @@ Framework adaptativo para construir, evoluir, operar e auditar projetos com soft
 
 | Artefato | Papel |
 | --- | --- |
-| [Documento oficial](DOBLA_FORGE_V0_DOCUMENTO_OFICIAL.md) | Doutrina e especificação conceitual vigentes da V0. |
+| [Documento oficial](../DOBLA_FORGE_V0_DOCUMENTO_OFICIAL.md) | Doutrina e especificação conceitual vigentes da V0; permanece na raiz original. |
 | [Log do Forge](DOBLA_FORGE_V0_LOG.md) | Histórico do que ocorreu nesta fundação. |
 | [Decisões da V0](DOBLA_FORGE_V0_DECISOES.md) | Evidências, lacunas e decisões provisórias desta construção. |
 | [Templates](templates/) | Ponto de partida opcional para documento principal, log e Cell/contrato. |
-| [Mapa](DOBLA_FORGE_V0_MAPA.canvas) e [arquitetura de Cells](DOBLA_FORGE_V0_ARQUITETURA_CELLS.canvas) | Visuais conceituais do Obsidian; não são fontes normativas. |
-| [Prompt de bootstrap](DOBLA_FORGE_V0_PROMPT_CODEX.md) | Instrução da primeira construção, preservada como histórico operacional. |
-| [Princípios anteriores](DOBLA_ARQUITETURA_PRINCIPIOS_FUNDAMENTAIS.md) | Material histórico; consulte com a precedência do documento oficial. |
+| [Mapa](../DOBLA_FORGE_V0_MAPA.canvas) e [arquitetura de Cells](../DOBLA_FORGE_V0_ARQUITETURA_CELLS.canvas) | Visuais conceituais do Obsidian; não são fontes normativas. |
+| [Prompt de bootstrap](../DOBLA_FORGE_V0_PROMPT_CODEX.md) | Instrução da primeira construção, preservada como histórico operacional. |
+| [Princípios anteriores](../DOBLA_ARQUITETURA_PRINCIPIOS_FUNDAMENTAIS.md) | Material histórico; consulte com a precedência do documento oficial. |
 
 ## Limites desta V0
 

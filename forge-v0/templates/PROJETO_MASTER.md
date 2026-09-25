@@ -1,6 +1,6 @@
 # [Nome do projeto] — contexto corrente
 
-> Template opcional. Ajuste à escala e à documentação existente do projeto. Referência normativa: [DÔBLA Forge V0](../DOBLA_FORGE_V0_DOCUMENTO_OFICIAL.md).
+> Template opcional. Ajuste à escala e à documentação existente do projeto. Referência normativa: [DÔBLA Forge V0](../../DOBLA_FORGE_V0_DOCUMENTO_OFICIAL.md).
 
 ## Identificação e objetivo
 
