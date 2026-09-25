@@ -1,0 +1,11 @@
+# Defesa básica para a pasta versionada do Forge; revisar o conteúdo antes de qualquer commit.
+.env
+.env.*
+*.pem
+*.key
+*.p12
+*.pfx
+*secret*
+*credencial*
+security-vault/
+*.tmp

@@ -1,0 +1,138 @@
+{
+  "nodes": [
+    {
+      "id": "forge",
+      "type": "text",
+      "x": 0,
+      "y": 0,
+      "width": 420,
+      "height": 220,
+      "color": "6",
+      "text": "# DÔBLA Forge V0\n\nFramework adaptativo para projetos com software, integrações e Agents.\n\n**Tanto gente quanto agente.**"
+    },
+    {
+      "id": "principles",
+      "type": "text",
+      "x": 560,
+      "y": 0,
+      "width": 420,
+      "height": 260,
+      "color": "4",
+      "text": "## 1 · PRINCÍPIOS\n\n- Adaptabilidade\n- Base Evolutiva\n- Complexidade Justificada\n- KISS / YAGNI\n- Baixo acoplamento\n- Blast radius mínimo"
+    },
+    {
+      "id": "structure",
+      "type": "text",
+      "x": 1120,
+      "y": 0,
+      "width": 420,
+      "height": 270,
+      "color": "5",
+      "text": "## 2 · ESTRUTURA\n\n- Cells\n- Agent = Cell especial\n- Fronteiras\n- Portas + contratos\n- Intercambiabilidade\n- Hierarquia plana"
+    },
+    {
+      "id": "governance",
+      "type": "text",
+      "x": 1680,
+      "y": 0,
+      "width": 420,
+      "height": 270,
+      "color": "3",
+      "text": "## 3 · GOVERNANÇA\n\n- Empower\n- Commands\n- Adaptation\n- Conformance\n- HITL conforme risco\n- Autoridade explícita"
+    },
+    {
+      "id": "security",
+      "type": "text",
+      "x": 2240,
+      "y": 0,
+      "width": 420,
+      "height": 270,
+      "color": "1",
+      "text": "## 4 · SECURITY\n\n- Security by design\n- Least privilege\n- Secrets segregados\n- Observabilidade\n- /kill · /restrict · /supervision\n- Contenção de falhas"
+    },
+    {
+      "id": "trace",
+      "type": "text",
+      "x": 2800,
+      "y": 0,
+      "width": 420,
+      "height": 270,
+      "color": "2",
+      "text": "## 5 · RASTREABILIDADE\n\n- Arquivo master\n- Log = histórico\n- Checkpoint = estado recuperável\n- Git/GitHub = estado técnico versionado\n- Evidence / Tests quando necessários"
+    },
+    {
+      "id": "evolution",
+      "type": "text",
+      "x": 3360,
+      "y": 0,
+      "width": 420,
+      "height": 270,
+      "color": "6",
+      "text": "## 6 · EVOLUÇÃO\n\n- Uso real → evidência → mudança\n- Learning com revisão\n- Projetos legados continuam válidos\n- Router / Orchestrator só quando necessários"
+    },
+    {
+      "id": "project_defined",
+      "type": "text",
+      "x": 1120,
+      "y": 420,
+      "width": 980,
+      "height": 180,
+      "color": "5",
+      "text": "### DEFINIDO POR PROJETO\n\nSource of Truth operacional · estrutura concreta · ferramentas · nível de segurança · organização interna · mecanismos de execução.\n\n**O Forge orienta; o projeto decide como concretizar.**"
+    },
+    {
+      "id": "deferred",
+      "type": "text",
+      "x": 2240,
+      "y": 420,
+      "width": 980,
+      "height": 180,
+      "color": "6",
+      "text": "### DELIBERADAMENTE ADIADO NA V0\n\nTask / Work Unit · Project State · Ownership · Lease · Router completo · Orchestrator/Conductor · multi-agent complexo.\n\nPossibilidades preservadas, não requisitos atuais."
+    }
+  ],
+  "edges": [
+    {
+      "id": "e1",
+      "fromNode": "forge",
+      "fromSide": "right",
+      "toNode": "principles",
+      "toSide": "left"
+    },
+    {
+      "id": "e2",
+      "fromNode": "principles",
+      "fromSide": "right",
+      "toNode": "structure",
+      "toSide": "left"
+    },
+    {
+      "id": "e3",
+      "fromNode": "structure",
+      "fromSide": "right",
+      "toNode": "governance",
+      "toSide": "left"
+    },
+    {
+      "id": "e4",
+      "fromNode": "governance",
+      "fromSide": "right",
+      "toNode": "security",
+      "toSide": "left"
+    },
+    {
+      "id": "e5",
+      "fromNode": "security",
+      "fromSide": "right",
+      "toNode": "trace",
+      "toSide": "left"
+    },
+    {
+      "id": "e6",
+      "fromNode": "trace",
+      "fromSide": "right",
+      "toNode": "evolution",
+      "toSide": "left"
+    }
+  ]
+}
