@@ -28,6 +28,12 @@ Histórico da evolução do Forge. O estado e as regras vigentes estão no [docu
 - Criados guias para fundamentos, arquitetura, governança, operação e evolução. A organização documental descrita no guia de projetos se aplica a projetos que usam o DÔBLA, não à estrutura interna do Forge.
 - Router e orquestração foram descritos como conceitos adiados, conforme a fonte oficial. O operador pediu revisão local antes de qualquer nova atualização no Git ou publicação no GitHub; esta reorganização permanece sem novo commit.
 
+## 2026-09-25 — Referências de arquitetura e economia de contexto
+
+- Lidas referências complementares da raiz do Obsidian Vault e de `Prompts/`, incluindo engenharia de sistemas de Agents, prompt mestre, estratégia de créditos, padrão SDR, padrão de backend/Supabase e materiais de contexto do DCC. A [matriz de origem](REFERENCIAS_COMPLEMENTARES.md) registra o aproveitamento e seus limites.
+- O operador confirmou como prática geral o ciclo de conferir GitHub, ler e atualizar o arquivo master e consultar logs, testes e cache. A seção 27.1 do documento oficial incorpora essa regra nos projetos com fluxo de GitHub, sem presumir cache já implementado.
+- Criados guias de ciclo de tarefa, engenharia de Agents, backend e integrações, aplicação SDR e templates opcionais de tarefa e registro de testes. Arquivos de referência e projetos existentes permaneceram intocados.
+
 ## Para próximas entradas
 
 Registre data, escopo, ação, resultado, verificação e referência ao artefato ou checkpoint quando houver. Uma mudança de regra deve apontar também para a alteração no documento oficial.

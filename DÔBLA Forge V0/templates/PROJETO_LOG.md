@@ -8,6 +8,7 @@
 - **Ação ou decisão:**
 - **Resultado e impacto:**
 - **Verificação ou evidência:**
+- **Registro de testes consultado/atualizado:** revisão, ambiente e resultado relevantes.
 - **Referência:** arquivo, revisão Git, sistema ou outro registro recuperável, sem secrets.
 - **Pendência ou próximo passo:**
 

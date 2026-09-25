@@ -12,6 +12,8 @@ Uma pessoa ou Agent deve localizar com pouca busca o contexto corrente, as respo
 - **Log separado quando útil:** histórico datado do que aconteceu; não compete com o estado corrente.
 - **Contratos e Cells:** podem ser seções ou arquivos próprios conforme escala e quantidade de interações.
 - **Evidências e checkpoints:** apontados a partir do documento principal ou log, sem duplicar dados sensíveis.
+- **Registro de testes:** identifica revisão, ambiente, cenário e resultado já verificados, para reuso consciente em tarefas futuras. Pode ser seção ou arquivo existente.
+- **Cache, se útil:** registra origem, escopo, validade e invalidação; não exige arquivo nem serviço próprio na V0.
 
 ## Exemplo de referência, não padrão obrigatório
 
@@ -19,6 +21,7 @@ Uma pessoa ou Agent deve localizar com pouca busca o contexto corrente, as respo
 projeto/
 ├── PROJETO.md                 # contexto e estado corrente
 ├── LOG.md                     # histórico, se necessário
+├── TESTES.md                  # evidências de validação, se útil
 ├── cells/                     # somente Cells reais
 ├── contratos/                 # se não couberem junto às Cells
 ├── integracoes/               # implementações e adaptadores existentes
@@ -26,6 +29,8 @@ projeto/
 ```
 
 Um projeto pequeno pode precisar apenas do documento principal e de um log. Outro pode manter documentos por cliente, sistemas externos ou uma estrutura de código própria. A localização deve ajudar a inferir responsabilidade; nomes são defaults flexíveis, sujeitos ao ecossistema e à preferência operacional do projeto.
+
+Ao iniciar nova tarefa, use o [ciclo de contexto](../praticas/CICLO_DE_TAREFA_E_CONTEXTO.md). Quando o projeto usa GitHub, confira o estado remoto e local; depois consulte o documento principal e a evidência anterior pertinente. Após mudar algo relevante, atualize o estado corrente, o log e os testes executados.
 
 ## Aplicação a projeto legado
 

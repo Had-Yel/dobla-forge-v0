@@ -8,6 +8,7 @@
 - Problema que resolve:
 - Escopo atual e limites:
 - Estado corrente (com data):
+- Revisão técnica consultada e eventual divergência entre GitHub e trabalho local:
 
 ## Arquitetura atual
 
@@ -39,3 +40,5 @@
 - Próxima ação verificável:
 - Log histórico do projeto:
 - Evidências, testes e checkpoints técnicos relevantes:
+- Registro de testes e condições para reutilizar evidências anteriores:
+- Cache existente, se houver: fonte, escopo, validade e invalidação.

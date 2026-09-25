@@ -52,14 +52,14 @@ Arquivos principais consultados, com caminhos relativos à raiz do Obsidian Vaul
 - **Justificativa e evidência:** Git existe no ambiente e o documento oficial distingue estado técnico versionado de log e dados operacionais.
 - **Impacto:** a V0 passa a ter um primeiro checkpoint técnico local.
 - **Reversibilidade:** alta; não houve publicação externa.
-- **Status:** **PROVISÓRIO**.
-- **Revisão humana:** decidir se/quando publicar em remote.
+- **Status:** **SUPERADA** quanto à ausência de remote: o operador aprovou posteriormente a publicação em repositório privado no GitHub, que passou a ser o remote do Forge.
+- **Revisão humana:** reavaliar estratégia de backup e distribuição apenas se o uso exigir.
 
 ## Lacunas para uso real
 
 - Nenhum projeto piloto foi adaptado ao Forge nesta execução; a utilidade dos templates ainda precisa ser observada no uso.
 - Não há contrato técnico universal nem formato obrigatório de Empower, Adaptation ou Conformance. O documento oficial os define conceitualmente e cada projeto concretiza quando necessário.
-- Não foi estabelecida política de backup ou publicação remota para esta pasta.
+- A publicação remota foi autorizada e realizada posteriormente; política de backup além do versionamento ainda não foi estabelecida.
 
 ## Direção posterior do operador
 
@@ -67,4 +67,13 @@ Arquivos principais consultados, com caminhos relativos à raiz do Obsidian Vaul
 - `DÔBLA Forge V0/` contém a fonte normativa de trabalho, guias por ramo e templates para aplicar o framework a projetos reais.
 - O guia de organização descreve projetos **que usam** o DÔBLA; não impõe a árvore interna do Forge aos projetos.
 - Router e estruturas correlatas permanecem conceituais e adiados na V0, conforme o documento oficial.
-- Alterações desta reorganização devem ser revistas localmente antes de qualquer novo commit ou publicação externa.
+- A revisão local da reorganização foi concluída e o operador aprovou a publicação em repositório privado. Esta instrução histórica foi cumprida.
+
+## D-04 — Continuidade de contexto e evidências
+
+- **Problema:** referências de DCC, SDR e engenharia de Agents descrevem economia de contexto, mas a sequência de trabalho entre GitHub, arquivo master, testes e log precisava ficar explícita no Forge.
+- **Decisão:** registrar o ciclo na seção 27.1 da fonte normativa e detalhá-lo no guia de práticas. Registrar testes em formato recuperável; usar cache apenas quando houver benefício e regra de invalidação.
+- **Justificativa e evidência:** documentos complementares do Obsidian Vault e esclarecimento direto do operador. A [matriz de referências](REFERENCIAS_COMPLEMENTARES.md) distingue princípios gerais de detalhes específicos dos projetos.
+- **Impacto:** a próxima tarefa pode reutilizar contexto e evidência sem presumir que um cache técnico já exista. O arquivo master continua a fonte de contexto corrente e o log continua histórico.
+- **Reversibilidade:** alta nos guias e templates; alteração da regra oficial requer nova versão registrada.
+- **Status:** **ADOTADA NA V0**.

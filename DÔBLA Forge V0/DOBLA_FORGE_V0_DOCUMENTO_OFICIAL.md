@@ -804,6 +804,14 @@ Princípios:
 
 Context Builder, Cache e Model Router são possibilidades de evolução, não requisitos universais da V0.
 
+## 27.1 Ciclo de contexto por tarefa
+
+Ao iniciar uma tarefa em um projeto que usa GitHub, conferir a revisão remota e compará-la com o estado local antes de tomar o código local como vigente. Em projetos com outro fluxo de versionamento, consultar a fonte técnica equivalente. Divergências devem ser resolvidas ou explicitadas antes de mudanças dependentes delas; a consulta não autoriza sobrescrever trabalho local.
+
+Ler o arquivo master do projeto e apenas as fontes adicionais necessárias para a tarefa. Consultar no log, no registro de testes e nas evidências existentes o que já foi verificado, em qual revisão e ambiente, antes de repetir investigação ou execução. Resultado anterior pode ser reutilizado quando ainda se aplica; mudanças de código, dados, dependências, ambiente ou critérios podem exigir nova validação.
+
+Após uma mudança relevante, atualizar o estado corrente no arquivo master, registrar no log a ação e a evidência, e acrescentar ou atualizar o registro de testes quando houver validação. O cache é uma estratégia possível para evitar recomputação, com escopo, origem, validade e invalidação identificáveis. A V0 não exige um arquivo de cache nem um mecanismo universal.
+
 ---
 
 # 28. Colaboração humano–máquina

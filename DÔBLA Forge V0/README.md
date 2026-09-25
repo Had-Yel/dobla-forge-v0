@@ -18,16 +18,18 @@ Os cinco arquivos anteriores à construção do framework foram preservados em [
 | [Organização de projetos](arquitetura/ORGANIZACAO_DE_PROJETOS.md) | Como documentar e estruturar **um projeto que usa o DÔBLA**? |
 | [Empower](governanca/EMPOWER.md), [Commands](governanca/COMMANDS.md) e [Adaptation/Conformance](governanca/ADAPTATION_E_CONFORMANCE.md) | Quem pode fazer o quê e como verificar adaptações? |
 | [Security](operacao/SECURITY.md), [rastreabilidade](operacao/RASTREABILIDADE.md) e [observabilidade](operacao/OBSERVABILIDADE.md) | Como limitar risco, recuperar estado e entender o que aconteceu? |
+| [Ciclo de tarefa e contexto](praticas/CICLO_DE_TAREFA_E_CONTEXTO.md), [engenharia de Agents](praticas/ENGENHARIA_DE_AGENTS.md) e [backend e integrações](praticas/BACKEND_E_INTEGRACOES.md) | Como aplicar o Forge com continuidade, economia de contexto e validação? |
+| [Aplicação SDR](aplicacoes/AGENTE_SDR.md) | Como os conceitos se traduzem em um caso concreto sem virar regra geral? |
 | [Router e orquestração](evolucao/ROUTER_E_ORQUESTRACAO.md) e [Learning](evolucao/LEARNING.md) | Quais conceitos estão preservados para evolução, sem implementação obrigatória na V0? |
 
 ## Aplicar em um projeto
 
 1. Leia o [documento oficial](DOBLA_FORGE_V0_DOCUMENTO_OFICIAL.md) para entender as invariantes da V0.
-2. Identifique objetivo, estado corrente, responsáveis, dados importantes e Source of Truth por domínio. Use [organização de projetos](arquitetura/ORGANIZACAO_DE_PROJETOS.md) como referência, inclusive para projetos legados.
+2. Siga o [ciclo de tarefa](praticas/CICLO_DE_TAREFA_E_CONTEXTO.md): confira a revisão no GitHub quando o projeto o utilizar, leia o arquivo master e recupere logs e testes pertinentes. Identifique objetivo, estado corrente, responsáveis, dados importantes e Source of Truth por domínio. Use [organização de projetos](arquitetura/ORGANIZACAO_DE_PROJETOS.md) como referência, inclusive para projetos legados.
 3. Defina Cells somente onde houver responsabilidade e fronteira reais; registre contratos nas interações entre elas. Se houver Agent, defina seus limites e qualquer Empower explícito.
-4. Escolha a menor solução correta para o caso. Registre mudanças relevantes no log do projeto, verifique o resultado e mantenha secrets fora da documentação comum e do Git.
+4. Escolha a menor solução correta para o caso. Verifique o resultado, atualize o arquivo master, registre mudanças relevantes no log e evidências no registro de testes. Mantenha secrets fora da documentação comum e do Git.
 
-Os [templates](templates/) são pontos de partida opcionais. O projeto pode usar seus documentos atuais se cumprirem a mesma função.
+Os [templates](templates/) são pontos de partida opcionais. O projeto pode usar seus documentos atuais se cumprirem a mesma função. As [referências complementares](registro/REFERENCIAS_COMPLEMENTARES.md) mostram como os materiais do Obsidian Vault foram adaptados.
 
 ## Estado da V0
 

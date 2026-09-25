@@ -18,6 +18,8 @@ O Agent não adquire autoridade adicional só por existir. Sua capacidade técni
 
 O formato concreto pode variar. O projeto deve limitar o contexto e os dados fornecidos ao mínimo suficiente e manter secrets fora de prompts comuns. Controles determinísticos podem ser usados onde resolverem melhor regras críticas; isso é decisão do projeto, não uma topologia universal do Forge.
 
+O guia de [engenharia de Agents](../praticas/ENGENHARIA_DE_AGENTS.md) detalha especificação da tarefa, separação do contexto persistente e validação do comportamento. O [template de tarefa](../templates/TAREFA_AGENT.md) ajuda a apontar para fontes e evidências sem repetir o projeto inteiro.
+
 ## Exemplo conceitual
 
 Um Agent de atendimento pode interpretar uma mensagem e sugerir um agendamento. Consultar horários, criar uma reunião e enviar confirmação são ações distintas: cada uma depende de contrato, acesso e autoridade próprios. A fonte de verdade do horário é definida pelo projeto, não pelo fato de o Agent ter respondido.
