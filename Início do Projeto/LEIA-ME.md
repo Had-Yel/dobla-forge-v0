@@ -20,3 +20,7 @@ Esses arquivos documentam a origem do trabalho. A cópia do documento oficial de
 - [Aprendizados dos projetos de origem](APRENDIZADOS_DOS_PROJETOS_DE_ORIGEM.md): síntese histórica que ajudou a preencher lacunas da V0.
 
 Estes registros não criam regras para quem usa o framework. As regras vigentes estão no [documento oficial da V0](../DÔBLA%20Forge%20V0/DOBLA_FORGE_V0_DOCUMENTO_OFICIAL.md).
+
+
+## 27/10/2026 — Continuidade e reutilização
+A seção 27.1 do documento oficial explicita a consulta ao estado, às decisões, aos componentes, endpoints, caches e checkpoints antes de repetir ou criar. A prática correspondente remete à mesma autoridade. Checkpoints não reativam tarefas sem autorização; fontes locais oficiais do DÔBLA.dev permanecem distintas de caches e workspaces.

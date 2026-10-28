@@ -16,6 +16,8 @@ Use arquivo de orientação ou índice como caminho para a fonte, não como subs
 
 Antes de repetir uma análise ou teste, procure no log e no registro de testes a execução anterior, sua revisão, ambiente, entrada, resultado e limitações. Compare o que mudou desde então. Reuse a evidência somente se ainda sustentar a decisão atual.
 
+Antes de criar ou executar, verifique também componentes, integrações e endpoints existentes, além de pendências e checkpoints pertinentes. Reaproveite o que estiver adequado e autorizado. Um checkpoint indica o último estado conhecido; ele não reativa uma Task suspensa ou cancelada por si só.
+
 ## 3. Definir e executar
 
 Declare objetivo, escopo, invariantes, autorização, critério de aceitação e validação proporcional ao risco. Para Agents, especifique fronteiras, ferramentas e Empower aplicável. Faça a menor alteração correta, observe o resultado real e execute testes dirigidos ao comportamento alterado e às regressões plausíveis.

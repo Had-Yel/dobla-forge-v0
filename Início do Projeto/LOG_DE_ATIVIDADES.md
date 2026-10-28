@@ -40,3 +40,7 @@ Ele é diferente do [modelo de log](../DÔBLA%20Forge%20V0/templates/PROJETO_LOG
 ## Próximas entradas
 
 Registre data, atividade, arquivos ou área afetada, resultado, verificação, referência de versão e pendência real. Não copie credenciais, dados pessoais ou logs técnicos extensos para cá. Atualize o estado vigente na fonte apropriada; este arquivo permanece histórico.
+
+
+## 27/10/2026 — Continuidade e reutilização
+A seção 27.1 do documento oficial explicita a consulta ao estado, às decisões, aos componentes, endpoints, caches e checkpoints antes de repetir ou criar. A prática correspondente remete à mesma autoridade. Checkpoints não reativam tarefas sem autorização; fontes locais oficiais do DÔBLA.dev permanecem distintas de caches e workspaces.
